@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Smart Medicine Generator</title>
+<style>
+body{margin:0;padding:0;background:#f2f7ff;font-family:Arial,sans-serif;display:flex;justify-content:center;align-items:center;height:100vh}
+.card{background:#fff;width:350px;padding:25px;border-radius:15px;box-shadow:0 0 15px rgba(0,0,0,.2)}
+h1{text-align:center;color:#0066cc}
+p{font-size:17px;margin:10px 0}
+button{width:100%;padding:12px;background:#0066cc;color:#fff;border:none;border-radius:8px;font-size:18px;cursor:pointer}
+button:hover{background:#004d99}
+</style>
+</head>
+<body>
+<div class="card">
+<h1>Medicine Details</h1>
+<p><b>Medicine Name:</b> Paracetamol 500 mg</p>
+<p><b>Patient Name:</b> Sindhu</p>
+<p><b>Dosage:</b> 1 Tablet</p>
+<p><b>Time:</b> Morning 8:00 AM &amp; Night 8:00 PM</p>
+<p><b>Duration:</b> 5 Days</p>
+<p><b>Doctor:</b> Dr. Kumar</p>
+<p><b>Hospital:</b> ABC Hospital</p>
+<button onclick="setReminder()">Set Reminder</button>
+</div>
+<script>
+function setReminder(){alert("Reminder Set Successfully!");}
+</script>
+</body>
+</html>
